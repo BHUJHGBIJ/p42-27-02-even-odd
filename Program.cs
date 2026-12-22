@@ -6,7 +6,7 @@ class Program
     static bool IsEven(int n)
     {
         // TODO: напишите решение здесь
-        return false;
+        return n % 2 == 0;
     }
 
     static void Main()
@@ -27,3 +27,4 @@ class Program
         Console.WriteLine($"n = {n}: получено {result}, ожидалось {expected} - {status}");
     }
 }
+
